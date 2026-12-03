@@ -13,18 +13,17 @@ The assistant can perform various tasks using voice commands and automation feat
 - Perform Google searches
 - Answer user queries
 - Automation support
-- Smart assistant interaction
 
 ---
 
 ## Technologies Used
 
-- Python
-- SpeechRecognition
-- pyttsx3
-- pyaudio
-- webbrowser
-- OS module
+- Python : Serves as the core programming language that ties together the voice assistant's wake-word loop, command parsing, and integrations.
+- SpeechRecognition : Captures voice input and converts spoken audio into text (via recognize_google) so Tuesday can understand wake words and commands.
+- pyttsx3 : Provides offline text-to-speech synthesis so the assistant can speak greetings, responses, and Wikipedia summaries aloud.
+- pyaudio : Supplies the underlying microphone audio stream (sr.Microphone) that SpeechRecognition needs to record your voice.
+- webbrowser : Opens websites (like Google, YouTube, LinkedIn, Instagram) and music links from musiclibrary in your default browser.
+- OS module : Runs system-level commands (os.system) to launch local desktop applications such as Visual Studio Code.
 
 ---
 
