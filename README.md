@@ -10,8 +10,7 @@ The assistant can perform various tasks using voice commands and automation feat
 - Voice command recognition
 - Text-to-speech responses
 - Open websites and applications
-- Perform Google searches
-- Answer user queries
+- Perform specific Google searches
 - Automation support
 
 ---
@@ -30,18 +29,6 @@ The assistant can perform various tasks using voice commands and automation feat
 ## Project Objective
 
 The main objective of this project is to create an intelligent desktop voice assistant capable of automating daily tasks and providing a smooth human-computer interaction experience.
-
----
-
-## Future Improvements
-
-- GUI Dashboard
-- AI memory system
-- Chat history
-- Multi-language support
-- Mobile integration
-- Smart home automation
-- AI agent workflow integration
 
 ---
 
