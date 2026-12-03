@@ -1,6 +1,6 @@
-# Tuesday - Virtual Assistant
+# Tuesday - Voice Assistant
 
-Tuesday is a virtual voice assistant developed using Python.  
+Tuesday is a voice assistant developed using Python.  
 The assistant can perform various tasks using voice commands and automation features to improve user productivity and interaction.
 
 ---
